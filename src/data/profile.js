@@ -7,10 +7,10 @@ export const navigation = ['Home', 'Projects', 'Skills', 'About', 'Education', '
 export const mainTechnologies = ['Java', 'Spring Boot', 'JavaScript', 'React', 'Node.js', 'PostgreSQL'];
 export const skills = [
   { title: 'Programming Languages', description: 'Languages & data queries', items: ['JavaScript', 'TypeScript', 'Java', 'C#', 'Python', 'SQL'] },
-  { title: 'Frontend', description: 'Interfaces for the web', items: ['HTML', 'CSS', 'React'] },
-  { title: 'Backend', description: 'Application logic & APIs', items: ['Spring Boot', 'Node.js', 'Express.js', 'ASP.NET Core'] },
-  { title: 'Databases', description: 'Relational data & persistence', items: ['PostgreSQL', 'Microsoft SQL Server'] },
-  { title: 'Tools & Concepts', description: 'Development tools & fundamentals', items: ['Git', 'GitHub', 'Docker', 'RESTful APIs'] },
+  { title: 'Frontend', description: 'Interfaces for the web', items: ['HTML', 'CSS', 'React', 'Angular'] },
+  { title: 'Backend', description: 'Application logic & APIs', items: ['Spring Boot', 'Node.js', 'Express.js', 'ASP.NET Core', 'FastAPI'] },
+  { title: 'Databases', description: 'Relational and document databases', items: ['PostgreSQL', 'Microsoft SQL Server', 'MongoDB'] },
+  { title: 'Tools & Concepts', description: 'Development tools & fundamentals', items: ['Git', 'Docker', 'REST APIs', 'JWT', 'Jest', 'Swagger'] },
 ];
 // Training supplied by the owner; completion dates and certificate claims are not assumed.
 export const training = [
